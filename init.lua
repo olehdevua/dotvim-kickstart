@@ -49,6 +49,7 @@ require('lazy').setup({
   plugin_configs.nvim_tree_config(),
   plugin_configs.indent_blankline_config(),
   plugin_configs.nvim_lint_config(),
+  plugin_configs.nft_syntax(),
 
   --
   -- For additional information with loading, sourcing and examples see `:help lazy.nvim-🔌-plugin-spec`

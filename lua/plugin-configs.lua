@@ -1048,4 +1048,11 @@ function M.outline_config()
   }
 end
 
+function M.nft_syntax()
+  return {
+    "https://github.com/egberts/vim-syntax-nftables",
+    ft = "nftables",
+  }
+end
+
 return M
